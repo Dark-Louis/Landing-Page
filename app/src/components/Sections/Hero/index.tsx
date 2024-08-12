@@ -37,14 +37,18 @@ const Hero = () => {
           Le compagnon des étudiants <strong>JUNIA</strong>
         </span>
         {isMobile ? (
+          <>
           <DownloadButton
             platform={isIOS ? "ios" : "android"}
             className={"mt-8"}
           />
+          <DownloadButton platform={"web"} />
+          </>
         ) : (
           <div className={"flex flex-wrap justify-center gap-4 mt-8 w-full"}>
             <DownloadButton platform={"ios"} />
             <DownloadButton platform={"android"} />
+            <DownloadButton platform={"web"} />
           </div>
         )}
       </div>

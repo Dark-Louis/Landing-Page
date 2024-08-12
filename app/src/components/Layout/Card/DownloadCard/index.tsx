@@ -17,6 +17,7 @@ const DownloadCard = () => {
       >
         <DownloadButton platform={"ios"} />
         <DownloadButton platform={"android"} />
+        <DownloadButton platform={"web"} />
       </div>
     </div>
   );

@@ -11,6 +11,8 @@ const EcoIndexBadge = () => {
         unoptimized
         src="https://bff.ecoindex.fr/badge/?theme=dark&url=https://mauria.fr"
         alt="Ecoindex Badge"
+        width={100}
+        height={20}
       />
     </a>
   );
