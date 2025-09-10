@@ -2,7 +2,7 @@
 
 import React from "react";
 import { twMerge } from "tailwind-merge";
-import Hamburger from "@/components/Navigation/Header/Hambruger";
+import Hamburger from "@/components/Navigation/Header/Hamburger";
 import HeaderLink from "@/components/Navigation/Header/HeaderLink";
 import { Logo } from "@icons";
 import Link from "next/link";

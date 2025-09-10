@@ -53,7 +53,7 @@ const WebContent = () => {
       />
       <div className={"flex flex-col items-start"}>
         <span className={"leading-none text-xs font-normal"}>
-        Accèder à la 
+        Accder à la
         </span>
         <span className={"leading-none text-base"}>version Web</span>
       </div>

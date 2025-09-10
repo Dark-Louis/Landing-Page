@@ -6,7 +6,7 @@ const Introduction = () => {
   return (
     <Section
       id={"présentation"}
-      title={"Mauria c'est quoi ?"}
+      title={"Mauria, c'est quoi ?"}
       className={"flex flex-col gap-4 justify-center"}
       sideContent={
         <div className={"rounded-3xl overflow-hidden"}>
@@ -28,18 +28,18 @@ const Introduction = () => {
         encore !
       </p>
       <p>
-        Tu connectes ton compte Aurion au premier lancement de l'application et
+        Tu te connectes avec ton compte Aurion au premier lancement de l'application et
         Mauria se charge du reste ! 💪🏻 <br />
-        Plus besoin de te connecter et attendre 10 minutes sur Aurion à chaque
+        Plus besoin de te connecter et d'attendre 10 minutes sur Aurion à chaque
         fois pour consulter tes informations 😴 : Mauria le fait pour toi et
-        rend tes données disponibles même lorsque tu es hors-ligne.
+        rend tes données disponibles même lorsque tu es hors ligne.
       </p>
 
       <p>
         <em>
-          Par contre, n'oublies pas d'actualiser tes données régulièrement pour
-          les garder à jour ! 😜
-        </em>
+          Par contre, n'oublie pas d'actualiser tes données régulièrement pour
+          les garder à jour !
+        </em> 😜
       </p>
     </Section>
   );

@@ -34,7 +34,7 @@ const Hero = () => {
         <span className={"block tracking-widest translate-y-1/2"}>Meet</span>
         <h1 className={titleClassNames}>Mauria</h1>
         <span>
-          Le compagnon des étudiants <strong>JUNIA</strong>
+          Le compagnon des étudiants de <strong>JUNIA</strong>
         </span>
         {isMobile ? (
           <>

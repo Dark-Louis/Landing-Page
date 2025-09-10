@@ -15,12 +15,12 @@ const Download = () => {
         Télécharge l'application dès maintenant !<br />
       </p>
       <p>
-        Disponible sous <strong>iOS</strong> et <strong>Android</strong> !
+        Disponible sur <strong>iOS</strong> et <strong>Android</strong> !
       </p>
       <p>
         <em>
-          (Psssst si ça l'App plaît, n'hésite pas à nous laisser un petit
-          commentaire ⭐️)
+          (Psssst si l'app te plaît, n'hésite pas à nous laisser un petit
+          commentaire </em>⭐️<em>)
         </em>
       </p>
     </Section>

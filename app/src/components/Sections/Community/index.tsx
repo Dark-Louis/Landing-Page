@@ -43,12 +43,12 @@ const Community = () => {
       id={"contribuer"}
     >
       <p>
-        <strong>Mauria</strong> est une application <strong>Open-Source</strong>
+        <strong>Mauria</strong> est une application <strong>open source</strong>
         , ce qui signifie que tout le monde peut contribuer à son développement
         ! 🤝 <br />À l'origine, <strong>Mauria</strong> a été développée par
         deux étudiants de <strong>JUNIA ISEN</strong>, Milo et Louis. Mais
         aujourd'hui elle est maintenue par toute une communauté d'étudiants{" "}
-        <strong>JUNIA</strong> 💪🏻.
+        <strong>JUNIA</strong>. 💪🏻
       </p>
       <p>
         L'application a été développée en collaboration avec{" "}

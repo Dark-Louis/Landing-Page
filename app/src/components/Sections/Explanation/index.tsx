@@ -14,7 +14,7 @@ const Explanations = () => {
             src={"/images/Login.webp"}
             width={1200}
             height={1200}
-            alt={"Page d'accueil de Mauria"}
+            alt={"Écran de connexion de Mauria"}
           />
         </div>
       }
@@ -24,19 +24,19 @@ const Explanations = () => {
         Aurion.&nbsp;
         <strong>Mauria</strong> les gardera en mémoire sur ton appareil pour te
         permettre de consulter tes informations sans avoir à te reconnecter à
-        chaque fois 🚀.
+        chaque fois. 🚀
       </p>
       <p>
-        Lorsque tu souhaites charger tes données, <strong>Mauria</strong> se
+        Lorsque tu souhaites actualiser tes données, <strong>Mauria</strong> se
         connecte à Aurion et récupère tes informations automatiquement&nbsp;
-        <em>(En faisant ce que l'on appelle du scrapping 🤓)</em>.
+        <em>(en faisant ce qu'on appelle du scraping </em>🤓<em>)</em>.
         <br />
         Tu peux ensuite consulter tes notes, ton emploi du temps, tes absences,
-        etc 🤩.
+        etc. 🤩
       </p>
       <p>
         <strong>Mauria</strong> ne stocke aucune donnée sur ses serveurs sans
-        ton accord, tout est stocké sur ton appareil 🔒 !
+        ton accord : tout est stocké sur ton appareil ! 🔒
       </p>
     </Section>
   );

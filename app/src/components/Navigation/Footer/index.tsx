@@ -20,7 +20,7 @@ const Footer = () => {
     <footer className={footerClassNames}>
       <div className={footerContentClassNames}>
         <Logo className={"w-12 h-12"} />
-        <span>© Mauria - GNU V3 Licence</span>
+        <span>© Mauria — GNU GPL v3</span>
         <div className={"flex items-center gap-4"}>
           <EcoIndexBadge />
           <HeaderLink
